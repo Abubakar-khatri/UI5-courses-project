@@ -1,0 +1,32 @@
+<mvc:View controllerName="courses.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <VBox >
+    <Button
+    text="Add Course"
+    press=".onAddCourse" />
+    </VBox>
+    <content>
+
+            <!-- Named Model Example -->
+
+            <Text
+                text="{courseModel>/courses/0/courseName}"
+                class="sapUiSmallMargin"/>
+
+            <!-- Aggregation Binding -->
+
+            <List items="{/courses}">
+
+                <StandardListItem
+                    title="{courseName}"
+                    description="{trainer}"
+                    type="Navigation"
+                    press=".onCoursePress"/>
+
+            </List>
+
+        </content>
+    </Page>
+</mvc:View>

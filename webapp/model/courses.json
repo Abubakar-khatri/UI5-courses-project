@@ -1,0 +1,25 @@
+{
+  "courses": [
+    {
+      "courseId": "C101",
+      "courseName": "SAP UI5",
+      "trainer": "Abu",
+      "duration": "20 Days",
+      "description": "Complete SAP UI5 Development Course"
+    },
+    {
+      "courseId": "C102",
+      "courseName": "SAP CAPM",
+      "trainer": "John",
+      "duration": "15 Days",
+      "description": "Cloud Application Programming Model Course"
+    },
+    {
+      "courseId": "C103",
+      "courseName": "SAP SuccessFactors",
+      "trainer": "David",
+      "duration": "25 Days",
+      "description": "SAP SuccessFactors Administration and Configuration"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<mvc:View controllerName="courses.controller.View3"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page
+        title="Add Course"
+        showNavButton="true"
+        navButtonPress=".onNavBack">
+
+        <content>
+        <VBox >
+            <!-- Two-Way Property Binding -->
+            <Input
+                placeholder="Course ID"
+                value="{newCourse>/courseId}" />
+
+            <!-- Two-Way Property Binding -->
+            <Input
+                placeholder="Course Name"
+                value="{newCourse>/courseName}" />
+
+            <!-- Two-Way Property Binding -->
+            <Input
+                placeholder="Trainer"
+                value="{newCourse>/trainer}" />
+
+            <!-- Two-Way Property Binding -->
+            <Input
+                placeholder="Duration"
+                value="{newCourse>/duration}" />
+
+            <!-- Two-Way Property Binding -->
+            <TextArea
+                placeholder="Description"
+                value="{newCourse>/description}" />
+
+            <!-- Property Binding -->
+            <Title text="{newCourse>/courseName}" />
+            
+            <!-- Button Event Handling -->
+            <Button
+                text="Save"
+                press=".onSave" />
+</VBox>
+        </content>
+
+    </Page>
+</mvc:View>

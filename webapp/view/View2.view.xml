@@ -1,0 +1,31 @@
+<mvc:View
+    controllerName="courses.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+>
+    <Page
+        title="Course Details"
+        showNavButton="true"
+        navButtonPress=".onNavBack">
+        <content>
+            <ObjectHeader
+                title="{courseName}"
+                number="{courseId}"
+            />
+
+            <VBox class="sapUiSmallMargin">
+                <Label text="Trainer" />
+
+                <Text text="{trainer}" />
+
+                <Label text="Duration" />
+
+                <Text text="{duration}" />
+
+                <Label text="Description" />
+
+                <Text text="{description}" />
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
